@@ -1,0 +1,185 @@
+/* -------- font links start -------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+/* -------- font links end -------- */
+body {
+    background: #243034;
+}
+
+/*  --------- common css start ------------- */
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+    vertical-align: middle;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+ol,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* ------------ common css end --------------- */
+/* ---------- variable part start ------------ */
+:root {
+    --fontFamily: "Inter", sans-serif;
+}
+
+
+/* ---------- variable part end ------------ */
+/* ------------- navbar part start ------------ */
+
+.menuBar {
+    padding-top: 35px;
+}
+
+.logo {
+    margin-right: 0;
+    padding: 0;
+}
+
+.menuItems ul {
+    gap: 80px;
+
+}
+
+
+
+.menuItems ul li a {
+    padding: 0 !important;
+    color: #fff !important;
+    font-size: 16px !important;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all linear .4s !important;
+
+}
+
+.menuItems ul li a:hover {
+    width: 116px;
+    height: 44px;
+    background: linear-gradient(#7CEEFF, #008B9F);
+    color: black !important;
+    transform: scale(1.1);
+
+
+}
+
+
+/* ------------- navbar part end ------------ */
+/* ---------- banner part start ------------- */
+#banner {
+    padding-top: 63px;
+}
+
+
+/* .bannerImg img{
+    width: 1002px;
+    max-width: none;
+    
+} */
+.bannerLine{
+    width: 635px;
+    height: 147px;
+    background: #314d505f;
+    border-radius: 80px;
+    margin-top: -59px;
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    
+
+}
+.bannerLine .text{
+    margin-left: 55px;
+}
+.bannerLine .text h2{
+    font-size: 26px;
+    font-family: var(--fontFamily);
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 33px;
+}
+.bannerLine .text p{
+    font-size: 16px;
+    font-family: var(--fontFamily);
+    font-weight: 600;
+    color: #fff;
+}
+.bannerText {
+    padding-top: 133px;
+    padding-bottom: 292px;
+    margin-left: 39px;
+}
+.bannerText h1{
+    font-size: 48px;
+    font-family: var(--fontFamily);
+    font-weight: 600;
+    color: #00B9D4;
+
+
+}
+.bannerText h1 span{
+    font-size: 155px;
+    color: #fff;
+}
+.bannerText p{
+    font-size: 18px;
+    font-weight: 600;
+    font-family: var(--fontFamily);
+    color: #fff;
+    width: 514px;
+
+}
+.bannerText a{
+    width: 455px;
+    height: 85px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #009EB5;
+    border-radius:30px ;
+    margin-top: 46px;
+    color: #fff;
+    font-size: 24px;
+    font-family: var(--fontFamily);
+    font-weight: 600;
+    transition: linear .4s;
+}
+.bannerText a:hover{
+    transform: scale(1.1);
+    color: black;
+}
+/* ----------- banner part end -------------- */
